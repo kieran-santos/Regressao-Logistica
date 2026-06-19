@@ -1,6 +1,6 @@
 # Regressão Logística
 
-Trabalho desenvolvido para a disciplina de [Machine Learning], com o objetivo de implementar uma **regressão logística do zero**, sem o uso de bibliotecas de Machine Learning (como `scikit-learn`), apenas com `numpy`.
+Trabalho desenvolvido para a disciplina de **Machine Learning**, com o objetivo de implementar uma **regressão logística do zero**, sem o uso de bibliotecas de Machine Learning (como `scikit-learn`), apenas com `numpy`.
 
 O projeto utiliza o famoso dataset do **Titanic** para prever, a partir de características dos passageiros, se eles sobreviveram ou não ao naufrágio.
 
